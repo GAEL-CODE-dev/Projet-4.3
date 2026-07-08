@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Admin</title>
+    <!-- Font Awesome 6 (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Fichier CSS externe -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <i class="fas fa-chart-pie"></i>
+            <h2>Dashboard</h2>
+        </div>
+        <nav class="menu">
+            <a href="#" class="menu-item active" data-page="dashboard">
+                <i class="fas fa-th-large"></i>
+                <span>Tableau de bord</span>
+            </a>
+            <a href="#" class="menu-item" data-page="analytics">
+                <i class="fas fa-chart-line"></i>
+                <span>Analytics</span>
+            </a>
+            <a href="#" class="menu-item" data-page="orders">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Commandes</span>
+            </a>
+            <a href="#" class="menu-item" data-page="users">
+                <i class="fas fa-users"></i>
+                <span>Utilisateurs</span>
+            </a>
+            <a href="#" class="menu-item" data-page="settings">
+                <i class="fas fa-cog"></i>
+                <span>Paramètres</span>
+            </a>
+            <a href="#" class="menu-item" data-page="logout">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Déconnexion</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+        <!-- HEADER -->
+        <header class="top-bar">
+            <div class="left">
+                <button class="toggle-btn" id="sidebarToggle" aria-label="Toggle sidebar">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <span class="page-title">Tableau de bord</span>
+            </div>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Rechercher..." />
+            </div>
+            <div class="right">
+                <button class="dark-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="profile">
+                    <div class="avatar">JD</div>
+                    <span class="name">Jean Dupont</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- CONTENT -->
+        <main class="content">
+            <!-- STATS CARDS -->
+            <section class="stats">
+                <div class="stats-card">
+                    <div class="stat-info">
+                            <span class="stat-value">45 230 FCFA</span>
+                            <span class="stat-label">Revenu total</span>
+                        </div>
+                        <div class="stat-icon"><i class="fas fa-coins"></i></div>
+                </div>
+                <div class="stats-card">
+                    <div class="stat-info">
+                        <span class="stat-value">1 234</span>
+                        <span class="stat-label">Utilisateurs</span>
+                    </div>
+                    <div class="stat-icon"><i class="fas fa-user-plus"></i></div>
+                </div>
+                <div class="stats-card">
+                    <div class="stat-info">
+                        <span class="stat-value">456</span>
+                        <span class="stat-label">Commandes</span>
+                    </div>
+                    <div class="stat-icon"><i class="fas fa-box"></i></div>
+                </div>
+                <div class="stats-card">
+                    <div class="stat-info">
+                        <span class="stat-value">+23%</span>
+                        <span class="stat-label">Croissance</span>
+                    </div>
+                    <div class="stat-icon"><i class="fas fa-arrow-up"></i></div>
+                </div>
+            </section>
+
+            <!-- DATA TABLE -->
+            <section class="data-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Client</th>
+                            <th>Email</th>
+                            <th>Montant</th>
+                            <th>Statut</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Alice Martin</strong></td>
+                            <td>alice@email.com</td>
+                            <td>245,00 FCFA</td>
+                            <td><span class="badge success">Payée</span></td>
+                            <td>12/06/2026</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bob Durand</strong></td>
+                            <td>bob@email.com</td>
+                            <td>129,50 FCFA</td>
+                            <td><span class="badge warning">En attente</span></td>
+                            <td>14/06/2026</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Claire Petit</strong></td>
+                            <td>claire@email.com</td>
+                            <td>89,99 FCFA</td>
+                            <td><span class="badge">Non payée</span></td>
+                            <td>15/06/2026</td>
+                        </tr>
+                        <tr>
+                            <td><strong>David Leroy</strong></td>
+                            <td>david@email.com</td>
+                            <td>312,00 FCFA</td>
+                            <td><span class="badge success">Payée</span></td>
+                            <td>16/06/2026</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Emma Dubois</strong></td>
+                            <td>emma@email.com</td>
+                            <td>67,30 FCFA</td>
+                            <td><span class="badge warning">En attente</span></td>
+                            <td>17/06/2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- CHARTS PLACEHOLDERS -->
+            <section class="charts">
+                <div class="chart-placeholder">
+                    <div class="chart-title"><i class="fas fa-chart-bar" style="margin-right: 0.5rem;"></i> Ventes mensuelles</div>
+                    <div class="chart-bars">
+                        <div class="chart-bar" style="height: 60px;"></div>
+                        <div class="chart-bar" style="height: 90px;"></div>
+                        <div class="chart-bar" style="height: 50px;"></div>
+                        <div class="chart-bar" style="height: 110px;"></div>
+                        <div class="chart-bar" style="height: 75px;"></div>
+                        <div class="chart-bar" style="height: 95px;"></div>
+                    </div>
+                    <div class="chart-legend">
+                        <span>Jan</span> <span>Fév</span> <span>Mar</span> <span>Avr</span> <span>Mai</span> <span>Juin</span>
+                    </div>
+                </div>
+                <div class="chart-placeholder">
+                    <div class="chart-title"><i class="fas fa-pie-chart" style="margin-right: 0.5rem;"></i> Répartition des revenus</div>
+                    <div class="chart-bars" style="justify-content: center; gap: 0.8rem;">
+                        <div class="chart-bar" style="height: 70px; width: 40px; background-color: #3b82f6;"></div>
+                        <div class="chart-bar" style="height: 100px; width: 40px; background-color: #60a5fa;"></div>
+                        <div class="chart-bar" style="height: 45px; width: 40px; background-color: #93c5fd;"></div>
+                        <div class="chart-bar" style="height: 85px; width: 40px; background-color: #2563eb;"></div>
+                    </div>
+                    <div class="chart-legend">
+                        <span>Produits</span> <span>Services</span> <span>Abonnements</span> <span>Autres</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            &copy; 2026 Dashboard Admin — Tous droits réservés
+        </footer>
+    </div>
+
+</body>
+</html>
